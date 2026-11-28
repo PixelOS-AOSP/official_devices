@@ -1,12 +1,60 @@
 {
     "response": [
         {
-            "datetime": "1763767943",
-            "filename": "PixelOS_caihong-16.0-20251121-2334.zip",
-            "id": "60a738f2379e955ceaae4cc02b4d2c255051f55cc250410f9f493761893776b0",
-            "size": 3001376196,
-            "url": "https://sourceforge.net/projects/pixelos-releases/files/sixteen/caihong/PixelOS_caihong-16.0-20251121-2334.zip",
-            "version": "16"
+            "datetime": "1795873029",
+            "filename": "PixelOS_caihong-17.0-20261128-1339.zip",
+            "id": "c75437b147609bfb9f99622bd05f3daada4fb39a1be6e8b34d1c7f9951304d62",
+            "size": 3165950184,
+            "url": "https://download.pixelos.net/seventeen/caihong/PixelOS_caihong-17.0-20261128-1339.zip",
+            "stream_url": "https://download.pixelos.net/seventeen/caihong/PixelOS_caihong-17.0-20261128-1339.zip",
+            "version": 17,
+            "stream": true,
+            "payload": [
+                {
+                    "offset": 5014,
+                    "FILE_HASH": "llQQ7mCPHL7w5oo7Tg2/uqzARYyzViXiOOOOQtQZ+Vw=",
+                    "FILE_SIZE": "3165941769",
+                    "METADATA_HASH": "19bYbbr1XprPeF5hUaFc4qkd5uq0XLes3GTZaYO+GC0=",
+                    "METADATA_SIZE": "180567"
+                }
+            ],
+            "additional_images": [
+                {
+                    "name": "init_boot-caihong_20261128_1339.img",
+                    "SHA256": "2439587e3b6c719c6e13f28e23c8de147c8dd28a0982fb3b6ed8c3be7235a525",
+                    "size": 8388608
+                },
+                {
+                    "name": "recovery-caihong_20261128_1339.img",
+                    "SHA256": "7bac225836952fa8b797f59b77f2e87c0e916be24f39bfe3703b17402ac589de",
+                    "size": 104857600
+                },
+                {
+                    "name": "super_empty-caihong_20261128_1339.img",
+                    "SHA256": "ec03e8b68bd343bb47ae856af55cd76c7daf5b6d5be563cd5464bb1d3091725c",
+                    "size": 5288
+                },
+                {
+                    "name": "vbmeta-caihong_20261128_1339.img",
+                    "SHA256": "fcfc82a0548ac50e64e656ec62f0148296286d1182a9b560009f132c4b54b3ca",
+                    "size": 12288
+                },
+                {
+                    "name": "dtbo-caihong_20261128_1339.img",
+                    "SHA256": "17824543164ea8bc96186915db46dec415dcb8c16002c466a17cd8e0918a9b03",
+                    "size": 25165824
+                },
+                {
+                    "name": "boot-caihong_20261128_1339.img",
+                    "SHA256": "3a1c2c8e60047851c4847451fcd8ce627f99d56127f34b8e6e036646ba039437",
+                    "size": 201326592
+                },
+                {
+                    "name": "vendor_boot-caihong_20261128_1339.img",
+                    "SHA256": "e7a194540a467305f679b3941e92572d3f0bf52b6b0e7b3a869016128939183e",
+                    "size": 201326592
+                }
+            ]
         }
     ]
 }
