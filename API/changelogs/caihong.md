@@ -5,7 +5,7 @@
 - Kernel updated to Linux 6.1.182
 - Kernel modules and devicetrees updated to CPH2573_16.0.5.702(EX01)
 - Added face unlock
-- Added OplusParts with Bypass charging, LTPO and Force OTG Quick Settings tiles
+- Added OplusParts with Bypass charging and Force OTG Quick Settings tiles
 - Switched to the threaded Vulkan RenderEngine and Vulkan UI renderer
 - Let SurfaceFlinger use the big cluster
 - Games now default to 144 Hz
