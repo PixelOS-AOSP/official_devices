@@ -1,6 +1,6 @@
 # Prerequisites:
-- Device must be running OxygenOS version with ARB index 0
-- Flash the current build again using local install to ensure both slots have the same firmware. (Failing to do so will get you bricked)
+- Device must be running OxygenOS version 16.0.5.1301 or up (based on ARB 1)
+- Flash the current build again using local install to ensure both slots have the same firmware. (Failing to do so can get you bricked)
 
 # Clean flash:
 - Reboot to bootloader
@@ -11,9 +11,9 @@
    -  `fastboot flash dtbo dtbo.img`
    -  `fastboot flash recovery recovery.img`
 - Reboot to recovery
+- Format data before sideload
 - Sideload ROM zip
    -  `adb sideload PixelOS*.zip`
-- Format data after sideload
 - Reboot and voila!
 
 # Updating to a newer build (dirty flash):
