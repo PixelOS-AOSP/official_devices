@@ -1,45 +1,45 @@
 [
     {
-        "datetime": 1794471770,
+        "datetime": 1795871748,
         "files": [
             {
-                "filename": "PixelOS_alioth-17.0-20261112-0826.zip",
+                "filename": "PixelOS_alioth-17.0-20261128-1319.zip",
                 "os_patch_level": "2026-11-01",
                 "os_sdk_level": 37,
-                "sha256": "8e1939f9a3ce9dfef6ad07e28c354f136ee2b7495f2caae0411d50995dd32cca",
-                "size": 2930373013,
-                "url": "https://download.pixelos.net/seventeen/alioth/PixelOS_alioth-17.0-20261112-0826.zip",
-                "ota_property_files": "payload_metadata.bin:4232:168727,payload.bin:4232:2930365380,payload_properties.txt:2930369670:156,apex_info.pb:2028:1448,care_map.pb:3523:662,metadata:69:693,metadata.pb:830:1150                        "
+                "sha256": "4d773a1b0107ac1b9bca601448f25c194b3aaa5ba9ec5f663f69bb6e7e17090b",
+                "size": 2930427406,
+                "url": "https://download.pixelos.net/seventeen/alioth/PixelOS_alioth-17.0-20261128-1319.zip",
+                "ota_property_files": "payload_metadata.bin:4232:168725,payload.bin:4232:2930419773,payload_properties.txt:2930424063:156,apex_info.pb:2028:1448,care_map.pb:3523:662,metadata:69:693,metadata.pb:830:1150                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "dtbo-alioth_20261112_0826.img",
+                "name": "dtbo-alioth_20261128_1319.img",
                 "SHA256": "e77ca95a61b4c46323c8fd651c252f498bbce19a3e4ffb6e6f6c521313110d7b",
                 "size": 33554432
             },
             {
-                "name": "boot-alioth_20261112_0826.img",
-                "SHA256": "c2846216cbe321b8b47892769dea411de50cb5c9c34fef9608b5bcd7c380f553",
+                "name": "boot-alioth_20261128_1319.img",
+                "SHA256": "a15a0d9ba50968f587706a18f164f7ab41934cf648fc1071633cd8318149c50c",
                 "size": 201326592
             },
             {
-                "name": "vendor_boot-alioth_20261112_0826.img",
-                "SHA256": "2c1c6906847aaa901509736550acd4122f29d9a8132fe969a36f23c6c42168dc",
+                "name": "vendor_boot-alioth_20261128_1319.img",
+                "SHA256": "d2260dde6596d37d2c058eec140db0f5c979509d744642b17e096f88522cd605",
                 "size": 100663296
             }
         ],
         "incremental": [
             {
-                "filename": "alioth-10NC1cjRzUPvB0.zip",
+                "filename": "alioth-10ND4eVPld3pAP.zip",
                 "os_patch_level": "2026-11-01",
                 "os_sdk_level": 37,
-                "sha256": "bdb4c9f593976bd9ec304423cdff334be8d8f4d36c8ed6a54ac2d3d872a74397",
-                "size": 414344558,
-                "url": "https://download.pixelos.net/seventeen/alioth/alioth-10NC1cjRzUPvB0.zip",
-                "ota_property_files": "payload_metadata.bin:5208:348214,payload.bin:5208:414335950,payload_properties.txt:414341216:155,apex_info.pb:2788:1664,care_map.pb:4499:662,metadata:69:810,metadata.pb:947:1793                      "
+                "sha256": "b616af29e2801dcac5f28bb0197af764420b5b74c47b12dffa183616c67997c2",
+                "size": 63898823,
+                "url": "https://download.pixelos.net/seventeen/alioth/alioth-10ND4eVPld3pAP.zip",
+                "ota_property_files": "payload_metadata.bin:5192:241181,payload.bin:5192:63890232,payload_properties.txt:63895482:154,apex_info.pb:2772:1664,care_map.pb:4483:662,metadata:69:802,metadata.pb:939:1785                    "
             }
         ]
     }

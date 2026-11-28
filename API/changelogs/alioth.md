@@ -1,3 +1,7 @@
+# 28-Nov-2026
+- Fix random notification audio distortion
+- Fix random freezing issues on devices equipped with WD/SanDisk UFS.
+
 # 12-Nov-2026
 - Update signal strength thresholds from stock 
 - Update props from munch OS1.0.15.0.ULMCNXM
