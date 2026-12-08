@@ -1,50 +1,50 @@
 [
     {
-        "datetime": 1794330292,
+        "datetime": 1796725025,
         "files": [
             {
-                "filename": "PixelOS_Spacewar-17.0-20261110-1709.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_Spacewar-17.0-20261208-1020.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "bc0021da354e94b213ddb606e71a38a991e678873317df2399fa3075cd41865b",
-                "size": 2750333591,
-                "url": "https://download.pixelos.net/seventeen/Spacewar/PixelOS_Spacewar-17.0-20261110-1709.zip",
-                "ota_property_files": "payload_metadata.bin:4153:161387,payload.bin:4153:2750326037,payload_properties.txt:2750330248:156,apex_info.pb:1976:1448,care_map.pb:3471:635,metadata:69:678,metadata.pb:815:1113                        "
+                "sha256": "5f6d6449438bcff808f9847c899b94567a27e309b2309c3fe1682e800352294b",
+                "size": 2750330436,
+                "url": "https://download.pixelos.net/seventeen/Spacewar/PixelOS_Spacewar-17.0-20261208-1020.zip",
+                "ota_property_files": "payload_metadata.bin:4153:161390,payload.bin:4153:2750322882,payload_properties.txt:2750327093:156,apex_info.pb:1976:1448,care_map.pb:3471:635,metadata:69:678,metadata.pb:815:1113                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "super_empty-Spacewar_20261110_1709.img",
+                "name": "super_empty-Spacewar_20261208_1020.img",
                 "SHA256": "609e03dd1288b6e0b26ab26add4060789c938b66f51ceec11eeafa988b06212a",
                 "size": 5080
             },
             {
-                "name": "dtbo-Spacewar_20261110_1709.img",
+                "name": "dtbo-Spacewar_20261208_1020.img",
                 "SHA256": "2302abc41c723bcff89c193dff5b34100c0264d50494cf09c5f0f1e3bb2e4c59",
                 "size": 25165824
             },
             {
-                "name": "boot-Spacewar_20261110_1709.img",
-                "SHA256": "b4da400e916cd4fd22db94815c71015668eb0ad7c58add8ac3d1159973d6c2b7",
+                "name": "boot-Spacewar_20261208_1020.img",
+                "SHA256": "7600ca9ed29c1623646fda4bb21cdc7eb7b659af4af11f7ffa5e227e05bca11a",
                 "size": 100663296
             },
             {
-                "name": "vendor_boot-Spacewar_20261110_1709.img",
-                "SHA256": "fc2e494036d6ff5c533fa6f187b81017273d3791a7d63583ba9ecd07f3165358",
+                "name": "vendor_boot-Spacewar_20261208_1020.img",
+                "SHA256": "6d8d258bbfb5b163fb850ade40af71fb5a11c8abbf303de89930b3faac41f39d",
                 "size": 100663296
             }
         ],
         "incremental": [
             {
-                "filename": "Spacewar-10NC0xo6GjSR65.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "Spacewar-10ND2PnlPS5IxS.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "78cb6630b7dffbd793818b50001eb89c0a2671a4274678e3f5f6a84531de6cd2",
-                "size": 285176369,
-                "url": "https://download.pixelos.net/seventeen/Spacewar/Spacewar-10NC0xo6GjSR65.zip",
-                "ota_property_files": "payload_metadata.bin:5210:404257,payload.bin:5210:285167759,payload_properties.txt:285173027:155,apex_info.pb:2817:1664,care_map.pb:4528:635,metadata:69:787,metadata.pb:924:1845                      "
+                "sha256": "48241a84a077982f751647e57c35df310a27d195422586fade713ab515cdafd6",
+                "size": 57179500,
+                "url": "https://download.pixelos.net/seventeen/Spacewar/Spacewar-10ND2PnlPS5IxS.zip",
+                "ota_property_files": "payload_metadata.bin:5082:383598,payload.bin:5082:57171019,payload_properties.txt:57176159:154,apex_info.pb:2689:1664,care_map.pb:4400:635,metadata:69:779,metadata.pb:916:1725                    "
             }
         ]
     }

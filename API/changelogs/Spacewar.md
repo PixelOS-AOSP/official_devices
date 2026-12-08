@@ -1,3 +1,6 @@
+# 08-Dec-2026
+- platform upstream (read blog)
+
 # 10-Nov-2026
 - Inlined kernel modules
 - Optimized kernel
