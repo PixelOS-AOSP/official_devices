@@ -1,0 +1,16 @@
+{
+    "maintainers": [
+        "ShelbyHell"
+    ],
+    "model": "moto g57 power / g100s",
+    "vendor": "Motorola",
+    "codename": "mumba",
+    "codename_alt": "mumba",
+    "active": true,
+    "version": "seventeen",
+    "release": "monthly",
+    "last_updated": "",
+    "download_link": "",
+    "archive": "https://sourceforge.net/projects/pixelos-releases/files/seventeen/mumba/",
+    "xda": null
+}
