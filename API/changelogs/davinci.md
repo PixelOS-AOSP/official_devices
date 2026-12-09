@@ -1,3 +1,6 @@
+# 09-Dec-2026
+- Platform upstream
+
 # 11-Nov-2026
 - Fixed charging limit issues
 - Fixed missing apps in play store 

@@ -1,43 +1,43 @@
 [
     {
-        "datetime": 1794374290,
+        "datetime": 1796754700,
         "files": [
             {
-                "filename": "PixelOS_davinci-17.0-20261111-0521.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_davinci-17.0-20261208-1834.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "c93712113cab3b07e47cf914adfa7eed27dd1d07159090ffd3088436e0f34e40",
-                "size": 2937956584,
-                "url": "https://download.pixelos.net/seventeen/davinci/PixelOS_davinci-17.0-20261111-0521.zip"
+                "sha256": "e07dda4e617df5718030365ae710905a6fd68e3b269467f25344d4f02d090c39",
+                "size": 2936341665,
+                "url": "https://download.pixelos.net/seventeen/davinci/PixelOS_davinci-17.0-20261208-1834.zip"
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "recovery-davinci_20261111_0521.img",
-                "SHA256": "9289f8f97d1bdd33a38e09be78981e521622d7d3f49763c624ea332d1f4f7c29",
+                "name": "recovery-davinci_20261208_1834.img",
+                "SHA256": "76bbf2d99f6e9407a46702091708a884465dd9306ef05e06772b8a72aa2949ab",
                 "size": 67108864
             },
             {
-                "name": "dtbo-davinci_20261111_0521.img",
+                "name": "dtbo-davinci_20261208_1834.img",
                 "SHA256": "4412b623cc32001aa477d85fc5264218bcd4bc5eee0ef497624ab6963c34b838",
                 "size": 33554432
             },
             {
-                "name": "boot-davinci_20261111_0521.img",
-                "SHA256": "94ab6dedd602e8011feb4c7d00777da9ba8ecc739d3d8cb244da281399d19b53",
+                "name": "boot-davinci_20261208_1834.img",
+                "SHA256": "508eba8e42c8fe7b821d115d1ee5775d3cbf8bc087a154caccfd9ac0f12ab0cb",
                 "size": 134217728
             }
         ],
         "incremental": [
             {
-                "filename": "davinci-10NC5HKS3kwcJ3.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "davinci-10ND3tJC2n52zw.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "536ff8d58d5b378c83839342a86038dde0c9d539f9e67a5bde633567aa9ff0ac",
-                "size": 665565000,
-                "url": "https://download.pixelos.net/seventeen/davinci/davinci-10NC5HKS3kwcJ3.zip"
+                "sha256": "20917c9d7924ca189347fa553b7d028cd11942d63a95e68cddb384ae2401660d",
+                "size": 158446814,
+                "url": "https://download.pixelos.net/seventeen/davinci/davinci-10ND3tJC2n52zw.zip"
             }
         ]
     }
