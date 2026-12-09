@@ -1,8 +1,3 @@
-- Fixed charging limit issues  
-- Fixed random display freezes and lines (hopefully)  
-- Fixed Bluetooth LHDC v5 audio codec  
-- Switched to Xiaomi AIDL face unlock HAL  
-- Introduced devfreq boost driver  
-- Fine tune slmk for better ram management  
+- Platform upstream  
 
 Learn more at [blog.pixelos.net](https://blog.pixelos.net/)

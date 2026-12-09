@@ -1,43 +1,43 @@
 [
     {
-        "datetime": 1794376106,
+        "datetime": 1796755985,
         "files": [
             {
-                "filename": "PixelOS_toco-17.0-20261111-0551.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_toco-17.0-20261208-1856.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "c3e6579780627c8100a4f38602ef4457fd7fdd82460e50eea1b5a0b127cae7ef",
-                "size": 3144020420,
-                "url": "https://download.pixelos.net/seventeen/toco/PixelOS_toco-17.0-20261111-0551.zip"
+                "sha256": "3778a00a734230797ede4d9b6e03ec05d95f07bd69dc54cc826bedaf2be4404c",
+                "size": 3144937113,
+                "url": "https://download.pixelos.net/seventeen/toco/PixelOS_toco-17.0-20261208-1856.zip"
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "recovery-toco_20261111_0551.img",
-                "SHA256": "316c2b305c9dd5eecc3dec44062df6c6ccdc61d9b6010ca4346163bbfc7f55e5",
+                "name": "recovery-toco_20261208_1856.img",
+                "SHA256": "c91e8d41858aebebd791f032da99249d7846f44bc182d16792c88915a0b42523",
                 "size": 134217728
             },
             {
-                "name": "dtbo-toco_20261111_0551.img",
+                "name": "dtbo-toco_20261208_1856.img",
                 "SHA256": "150722fdb56954547553e420a0e9aded287c40f6a89b3d1cfe85612c006ff824",
                 "size": 33554432
             },
             {
-                "name": "boot-toco_20261111_0551.img",
-                "SHA256": "db70fef29b7becb62296a56a3dfcf049d55fd55f4f4b9db5fce5c82932b6caa0",
+                "name": "boot-toco_20261208_1856.img",
+                "SHA256": "4d5ef6d5d93a2f0247501fae282268bf1d2afada0585bc842e089b68bb28b583",
                 "size": 134217728
             }
         ],
         "incremental": [
             {
-                "filename": "toco-10NC5IsSULK9Tx.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "toco-10ND3tS8cIlK1O.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "24233a949e37ac67f24b5b75e8ea97e7ea3468f0b5c200119c39818dd05c1f2f",
-                "size": 574905007,
-                "url": "https://download.pixelos.net/seventeen/toco/toco-10NC5IsSULK9Tx.zip"
+                "sha256": "38fbcd2968d85256fd377cc2296bdc2c41086d35abebb974a1cba07962246b10",
+                "size": 145743438,
+                "url": "https://download.pixelos.net/seventeen/toco/toco-10ND3tS8cIlK1O.zip"
             }
         ]
     }
