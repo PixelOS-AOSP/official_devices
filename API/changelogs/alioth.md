@@ -1,3 +1,6 @@
+# 09-Dec-2026
+- Platform upstream
+
 # 28-Nov-2026
 - Fix random notification audio distortion
 - Fix random freezing issues on devices equipped with WD/SanDisk UFS.
