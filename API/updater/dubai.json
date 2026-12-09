@@ -1,45 +1,45 @@
 [
     {
-        "datetime": 1794265176,
+        "datetime": 1796772670,
         "files": [
             {
-                "filename": "PixelOS_dubai-17.0-20261109-2303.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_dubai-17.0-20261208-2334.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "03298c533414516062442538434e06647869e14d021d1e081e7c8a0c4c48b668",
-                "size": 2648243175,
-                "url": "https://download.pixelos.net/seventeen/dubai/PixelOS_dubai-17.0-20261109-2303.zip",
-                "ota_property_files": "payload_metadata.bin:4222:179343,payload.bin:4222:2648235552,payload_properties.txt:2648239832:156,apex_info.pb:2049:1448,care_map.pb:3544:631,metadata:69:675,metadata.pb:812:1189                        "
+                "sha256": "e359d9bed53fa5b6bea6baf8ff8578ec30e26777e89dd7554b8b3282e074fc9e",
+                "size": 2648286977,
+                "url": "https://download.pixelos.net/seventeen/dubai/PixelOS_dubai-17.0-20261208-2334.zip",
+                "ota_property_files": "payload_metadata.bin:4222:179292,payload.bin:4222:2648279354,payload_properties.txt:2648283634:156,apex_info.pb:2049:1448,care_map.pb:3544:631,metadata:69:675,metadata.pb:812:1189                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "dtbo-dubai_20261109_2303.img",
+                "name": "dtbo-dubai_20261208_2334.img",
                 "SHA256": "603dedd5362c3444fa4bfb461fb6a65d3d3f6b0c622f67717e574d7365902a54",
                 "size": 25165824
             },
             {
-                "name": "boot-dubai_20261109_2303.img",
-                "SHA256": "020e4691e26b80d48c2be03808c7e11aa473dea691978f1faf5e1dfd640240e2",
+                "name": "boot-dubai_20261208_2334.img",
+                "SHA256": "4ffdcc512435a1397ea0fd38b6089942785be65500a53bd4021b191e473e070b",
                 "size": 100663296
             },
             {
-                "name": "vendor_boot-dubai_20261109_2303.img",
-                "SHA256": "699c1eb7bfa9db5df8dee0b80a9dd9985c30ecff1144676f68f2cbc499792832",
+                "name": "vendor_boot-dubai_20261208_2334.img",
+                "SHA256": "7d466d10563e7280f0097ca6c527d4f2501d368db964f1c1830fce6ff1db25ee",
                 "size": 100663296
             }
         ],
         "incremental": [
             {
-                "filename": "dubai-10NC0y09PjOSB1.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "dubai-10ND28ipVMmVye.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "d3e9bd848788531b0f5cd3624c6a73bdbec4c83335fd6c120de08c3e9874c233",
-                "size": 77464550,
-                "url": "https://download.pixelos.net/seventeen/dubai/dubai-10NC0y09PjOSB1.zip",
-                "ota_property_files": "payload_metadata.bin:5233:399071,payload.bin:5233:77455918,payload_properties.txt:77461209:154,apex_info.pb:2844:1664,care_map.pb:4555:631,metadata:69:776,metadata.pb:913:1883                    "
+                "sha256": "aac5503e9af461e11b3dbc371cb9552f79606c9c8f90b26721bf937d64f38d1f",
+                "size": 66225246,
+                "url": "https://download.pixelos.net/seventeen/dubai/dubai-10ND28ipVMmVye.zip",
+                "ota_property_files": "payload_metadata.bin:5233:385929,payload.bin:5233:66216614,payload_properties.txt:66221905:154,apex_info.pb:2844:1664,care_map.pb:4555:631,metadata:69:776,metadata.pb:913:1883                    "
             }
         ]
     }

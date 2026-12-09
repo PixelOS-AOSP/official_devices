@@ -1,3 +1,6 @@
+# 09-Dec-2026
+- platform upstream (read blog)
+
 # 10-Nov-2026
 - November security patch
 
