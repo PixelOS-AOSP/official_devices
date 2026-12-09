@@ -1,3 +1,6 @@
+# 09-Dec-2026
+- platform upstream (read blog)
+
 # 13-Nov-2026
 - Switch to Xiaomi AIDL face unlock HAL.
 - Fixed an issue where auto brightness adjustment was jumping instead of ramping due to MiuiCamera's temporary auto brightness adjustment.

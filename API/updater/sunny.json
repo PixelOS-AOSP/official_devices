@@ -1,40 +1,40 @@
 [
     {
-        "datetime": 1794525886,
+        "datetime": 1796759481,
         "files": [
             {
-                "filename": "PixelOS_sunny-17.0-20261112-2328.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_sunny-17.0-20261208-1955.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "b0ebc70c01ab13a77eeec46fa299ceff571b7b63477335ee0b6ee70410e9067d",
-                "size": 2920473124,
-                "url": "https://download.pixelos.net/seventeen/sunny/PixelOS_sunny-17.0-20261112-2328.zip",
-                "ota_property_files": "payload_metadata.bin:4149:112663,payload.bin:4149:2920465574,payload_properties.txt:2920469781:156,apex_info.pb:2009:1448,care_map.pb:3504:598,metadata:69:704,metadata.pb:841:1120                        "
+                "sha256": "8a94e359784b46ef39d8b0ce41e609f31ee32b4a3f95afcf61fc0a8682a950fa",
+                "size": 2920495746,
+                "url": "https://download.pixelos.net/seventeen/sunny/PixelOS_sunny-17.0-20261208-1955.zip",
+                "ota_property_files": "payload_metadata.bin:4149:112663,payload.bin:4149:2920488196,payload_properties.txt:2920492403:156,apex_info.pb:2009:1448,care_map.pb:3504:598,metadata:69:704,metadata.pb:841:1120                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "boot-sunny_20261112_2328.img",
-                "SHA256": "4c597fdda8ce5f5d5e63203df2778223e01dffc713979efb8bf8b1f0567fd443",
+                "name": "boot-sunny_20261208_1955.img",
+                "SHA256": "3cb913648e50e0444f4fecf59736a2ab85256009df16d504812ea4b12e5c058f",
                 "size": 134217728
             },
             {
-                "name": "vendor_boot-sunny_20261112_2328.img",
-                "SHA256": "235ae79bcbb96b978664cb993bc5196b017efc3c8a6c7c0f259c0e9dcf6f69ac",
+                "name": "vendor_boot-sunny_20261208_1955.img",
+                "SHA256": "0469c7022bc3d3d1f673c21f80f9d6f3a8e4cde6c198e32f6f37497ea80cd92a",
                 "size": 100663296
             }
         ],
         "incremental": [
             {
-                "filename": "sunny-10NC4aoOhfzT6g.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "sunny-10ND4lOkTs7Zzd.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "03a69e38f93f800871a557736d2a46edd3b060bd585c167d1fe070240287930e",
-                "size": 185151182,
-                "url": "https://download.pixelos.net/seventeen/sunny/sunny-10NC4aoOhfzT6g.zip",
-                "ota_property_files": "payload_metadata.bin:5034:228768,payload.bin:5034:185142748,payload_properties.txt:185147840:155,apex_info.pb:2678:1664,care_map.pb:4389:598,metadata:69:808,metadata.pb:945:1685                      "
+                "sha256": "3a3972b5d0440e72aa78fa8c22353f6631fb6f4e053d7bd9697b0c7cecca370f",
+                "size": 90807384,
+                "url": "https://download.pixelos.net/seventeen/sunny/sunny-10ND4lOkTs7Zzd.zip",
+                "ota_property_files": "payload_metadata.bin:5018:173076,payload.bin:5018:90798967,payload_properties.txt:90804043:154,apex_info.pb:2662:1664,care_map.pb:4373:598,metadata:69:800,metadata.pb:937:1677                    "
             }
         ]
     }
