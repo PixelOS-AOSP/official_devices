@@ -1,32 +1,32 @@
 [
     {
-        "datetime": 1794296593,
+        "datetime": 1796766744,
         "files": [
             {
-                "filename": "PixelOS_ginkgo-17.0-20261110-0748.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_ginkgo-17.0-20261208-2155.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "541f8e5c28b40c15d07ceeeef5b8738ba34de165b1135a9e18871e6aff0932ae",
-                "size": 2562525875,
-                "url": "https://download.pixelos.net/seventeen/ginkgo/PixelOS_ginkgo-17.0-20261110-0748.zip"
+                "sha256": "566882464e853b3b8a42df369690944dc7fd33cf5398d70715dc8b0d8467ecc2",
+                "size": 2562775713,
+                "url": "https://download.pixelos.net/seventeen/ginkgo/PixelOS_ginkgo-17.0-20261208-2155.zip"
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "recovery-ginkgo_20261110_0748.img",
-                "SHA256": "b12a45800c6fb8b6eda84ce9826f3f44b25981e8daaeca8fb759539dc48e5636",
+                "name": "recovery-ginkgo_20261208_2155.img",
+                "SHA256": "33c4cc74dfb7e202feaa9f852e84ade641b1dd9d03afe2419a4d17d71776f66c",
                 "size": 67108864
             },
             {
-                "name": "dtbo-ginkgo_20261110_0748.img",
+                "name": "dtbo-ginkgo_20261208_2155.img",
                 "SHA256": "14183db7153f72c7c28b6d6ac215e1a458d158a134b247367c0e85b2ead677bc",
                 "size": 8388608
             },
             {
-                "name": "boot-ginkgo_20261110_0748.img",
-                "SHA256": "0bf9fb64e8a0b542a2403c9945c4ac5e64710d3facde08a0cdd14158bfa6fae3",
+                "name": "boot-ginkgo_20261208_2155.img",
+                "SHA256": "dfdfa8ed33fa78f1f0eaf095e191f8e1dacba270f2bfd3eead3559d0189aaab5",
                 "size": 67108864
             }
         ]
