@@ -1,43 +1,43 @@
 [
     {
-        "datetime": 1794369917,
+        "datetime": 1796751174,
         "files": [
             {
-                "filename": "PixelOS_sweet-17.0-20261111-0408.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_sweet-17.0-20261208-1735.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "a1fcf6219df029002ef1d09ef60712d9e24c42d555d2f8243acb8e9f755eb7e0",
-                "size": 3087103897,
-                "url": "https://download.pixelos.net/seventeen/sweet/PixelOS_sweet-17.0-20261111-0408.zip"
+                "sha256": "042ab81f140bda7872eecea526578212e1d308451964335730a010d2eb53b86f",
+                "size": 3088074880,
+                "url": "https://download.pixelos.net/seventeen/sweet/PixelOS_sweet-17.0-20261208-1735.zip"
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "recovery-sweet_20261111_0408.img",
-                "SHA256": "c67233ff1f0d305b76983f67a84f5e1f5fab58693b2181b3391e8943f377224a",
+                "name": "recovery-sweet_20261208_1735.img",
+                "SHA256": "ab2498e1c941a23e1f088b318d28c6cf1235cd31500da45ef6d7a2e4fdd7aef7",
                 "size": 134217728
             },
             {
-                "name": "dtbo-sweet_20261111_0408.img",
+                "name": "dtbo-sweet_20261208_1735.img",
                 "SHA256": "a71f23deadc497c6acaece3c26a78e2764938af13a91819765ebc6a51b5ca261",
                 "size": 33554432
             },
             {
-                "name": "boot-sweet_20261111_0408.img",
-                "SHA256": "c6eb71a1081e95f482a5ecb175048b2e08a4ef190faac37e2b9130264227b15b",
+                "name": "boot-sweet_20261208_1735.img",
+                "SHA256": "85c9dc757012d3c1f8fbf164855068321485f3125bb2fb9c40bc8a0d521c48d2",
                 "size": 134217728
             }
         ],
         "incremental": [
             {
-                "filename": "sweet-10NC5LffuryNWo.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "sweet-10ND3tdwBOqROD.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "fd2d79627c1ad679b027a0f29a9308b1eb932846c45f7fd10cd9795d2acb045d",
-                "size": 615398462,
-                "url": "https://download.pixelos.net/seventeen/sweet/sweet-10NC5LffuryNWo.zip"
+                "sha256": "479d3a0eca61b5481f59ad957b755a3fe7967cbee0744d867d4a3ca0e4965063",
+                "size": 145519092,
+                "url": "https://download.pixelos.net/seventeen/sweet/sweet-10ND3tdwBOqROD.zip"
             }
         ]
     }
