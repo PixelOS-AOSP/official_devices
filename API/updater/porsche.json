@@ -1,45 +1,45 @@
 [
     {
-        "datetime": 1794324663,
+        "datetime": 1796787577,
         "files": [
             {
-                "filename": "PixelOS_porsche-17.0-20261110-1535.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_porsche-17.0-20261209-0344.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "ee0944859427d4c066d253f0869fd23e683e66738a612cff7c608eb2f1a561c7",
-                "size": 3214302572,
-                "url": "https://download.pixelos.net/seventeen/porsche/PixelOS_porsche-17.0-20261110-1535.zip",
-                "ota_property_files": "payload_metadata.bin:4517:188990,payload.bin:4517:3214294654,payload_properties.txt:3214299229:156,apex_info.pb:2163:1448,care_map.pb:3658:812,metadata:69:693,metadata.pb:830:1285                        "
+                "sha256": "3d6436a1075a83df02be1074022aed7a7b073adffa4a347bb701f1e99bc44a37",
+                "size": 3214307779,
+                "url": "https://download.pixelos.net/seventeen/porsche/PixelOS_porsche-17.0-20261209-0344.zip",
+                "ota_property_files": "payload_metadata.bin:4517:188987,payload.bin:4517:3214299861,payload_properties.txt:3214304436:156,apex_info.pb:2163:1448,care_map.pb:3658:812,metadata:69:693,metadata.pb:830:1285                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "dtbo-porsche_20261110_1535.img",
-                "SHA256": "1825f817b8f170d1d9f368d572c084080e537e26368f3640753cfc92a95df3cc",
+                "name": "dtbo-porsche_20261209_0344.img",
+                "SHA256": "a62ea9a450c507ec2aee876e2a063e12ad3d354dce6189216eaaef33f0a788f4",
                 "size": 25165824
             },
             {
-                "name": "boot-porsche_20261110_1535.img",
-                "SHA256": "026784343cbfbf235dcfc1766ffe198b81a06a643c13872f51c9645b1f7f7687",
+                "name": "boot-porsche_20261209_0344.img",
+                "SHA256": "81867f112f3bc210eec90299415a063bf4581c2e8a5a787cd8197ddc6fb15e02",
                 "size": 201326592
             },
             {
-                "name": "vendor_boot-porsche_20261110_1535.img",
-                "SHA256": "97288f21bfc6c8cbc0a81ebfbbb9635d5427528e3593f7d459fdef0a4ee79cfa",
+                "name": "vendor_boot-porsche_20261209_0344.img",
+                "SHA256": "3bfc84bdf4c9295641b3bc024fc30512f5c6bded48086ab9d3d5360bdf020d8d",
                 "size": 201326592
             }
         ],
         "incremental": [
             {
-                "filename": "porsche-10ND2Ix77Zd6Hl.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "porsche-10ND2OzWt585L2.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "fc9ece054b1836bf8e65795c2f90ab47be31931191c839ecdef075a248a4d0c3",
-                "size": 22366061,
-                "url": "https://download.pixelos.net/seventeen/porsche/porsche-10ND2Ix77Zd6Hl.zip",
-                "ota_property_files": "payload_metadata.bin:5609:448273,payload.bin:5609:22357053,payload_properties.txt:22362720:154,apex_info.pb:3039:1664,care_map.pb:4750:812,metadata:69:801,metadata.pb:938:2053                    "
+                "sha256": "df125b08668fe346f6149937d1ae3abe6ec632e484264fa164a5bf65a695e013",
+                "size": 62392612,
+                "url": "https://download.pixelos.net/seventeen/porsche/porsche-10ND2OzWt585L2.zip",
+                "ota_property_files": "payload_metadata.bin:5609:498595,payload.bin:5609:62383604,payload_properties.txt:62389271:154,apex_info.pb:3039:1664,care_map.pb:4750:812,metadata:69:801,metadata.pb:938:2053                    "
             }
         ]
     }

@@ -1,3 +1,6 @@
+# 10-Dec-2026
+- Platform upstream
+
 # 10-Nov-2026
 - Fixed OPlus Camera crash
 
