@@ -1,48 +1,48 @@
 [
     {
-        "datetime": 1794362441,
+        "datetime": 1796749929,
         "files": [
             {
-                "filename": "PixelOS_violet-17.0-20261111-0204.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_violet-17.0-20261208-1715.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "d426681bfbbc6e33f2fe155f41fa218bdedabec66f1d005c8fa0b7aa1e056453",
-                "size": 2970617365,
-                "url": "https://download.pixelos.net/seventeen/violet/PixelOS_violet-17.0-20261111-0204.zip"
+                "sha256": "f5a5e13c522fcd412b1bff0c853fa2d7c2581e53d592d64a252dd197d5494031",
+                "size": 2970509394,
+                "url": "https://download.pixelos.net/seventeen/violet/PixelOS_violet-17.0-20261208-1715.zip"
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "recovery-violet_20261111_0204.img",
-                "SHA256": "d358f8e07f35f546793017c05e6886395a8cb538cb9767130d45e6298bda63c3",
+                "name": "recovery-violet_20261208_1715.img",
+                "SHA256": "b937279c65ce3be387b34fcd49773ccacfa821bf57bce46973a3638b42791a86",
                 "size": 67108864
             },
             {
-                "name": "super_empty-violet_20261111_0204.img",
+                "name": "super_empty-violet_20261208_1715.img",
                 "SHA256": "d9fdb36cf8d0bea380e1d8a4b23200ea45d4a4f1314b54647c1626ebdd4af6a4",
                 "size": 4772
             },
             {
-                "name": "dtbo-violet_20261111_0204.img",
+                "name": "dtbo-violet_20261208_1715.img",
                 "SHA256": "c60259a04cae339f4e20bafe59a06ad8306a6a2294f3a3aad7a069e557c7ceda",
                 "size": 8388608
             },
             {
-                "name": "boot-violet_20261111_0204.img",
-                "SHA256": "72c5f4548ca37e2d97ea83a75967a270688e5e8ba80ad21e11a243afa2800765",
+                "name": "boot-violet_20261208_1715.img",
+                "SHA256": "9a09658bb6c35fa142033f4f2b41e93467c76282945e9785536356a36d646b99",
                 "size": 67108864
             }
         ],
         "incremental": [
             {
-                "filename": "violet-10NC5EZVvnA0t6.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "violet-10ND3shB4Gcv99.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "be342c01d5487069364e1a03198cc317c9c31c1f0fc1de82b82f48987ca71cc3",
-                "size": 702694717,
-                "url": "https://download.pixelos.net/seventeen/violet/violet-10NC5EZVvnA0t6.zip"
+                "sha256": "368c265242f99067ab784c1172ab6b54ff0c8c29646481a76f5c78bb9afacd60",
+                "size": 144181812,
+                "url": "https://download.pixelos.net/seventeen/violet/violet-10ND3shB4Gcv99.zip"
             }
         ]
     }

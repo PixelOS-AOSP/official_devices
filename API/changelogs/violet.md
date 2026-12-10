@@ -1,3 +1,6 @@
+# 10-Dec-2026
+- Platform upstream
+
 # 11-Nov-2026
 - Added Dolby Atmos
 - MIUI Camera: Vlog now works, front portrait and clone mode fixed, slow motion now plays back slowed down
