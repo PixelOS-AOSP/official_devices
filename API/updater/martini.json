@@ -1,39 +1,50 @@
 [
     {
-        "datetime": 1794430590,
+        "datetime": 1796733615,
         "files": [
             {
-                "filename": "PixelOS_martini-17.0-20261111-2100.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_martini-17.0-20261208-1244.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37,
-                "sha256": "a54b9d8b086fcccdbd8a4d6817998f7afc5c8162ddb2a0dd612b70d382953a52",
-                "size": 2977568584,
-                "url": "https://download.pixelos.net/seventeen/martini/PixelOS_martini-17.0-20261111-2100.zip",
-                "ota_property_files": "payload_metadata.bin:4553:180642,payload.bin:4553:2977560630,payload_properties.txt:2977565241:156,apex_info.pb:2194:1448,care_map.pb:3689:817,metadata:69:698,metadata.pb:835:1311                        "
+                "sha256": "7701ff657f56ef435ce30c655801bca8f092ccd8fd8c39c9b132afbfe16ad3e8",
+                "size": 2977560549,
+                "url": "https://download.pixelos.net/seventeen/martini/PixelOS_martini-17.0-20261208-1244.zip",
+                "ota_property_files": "payload_metadata.bin:4553:180638,payload.bin:4553:2977552595,payload_properties.txt:2977557206:156,apex_info.pb:2194:1448,care_map.pb:3689:817,metadata:69:698,metadata.pb:835:1311                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "vbmeta-martini_20261111_2100.img",
-                "SHA256": "deb7ab0d5507884ad5426739f6a931ce1df6bacd5bd7717aa3ca9319a44c570d",
+                "name": "vbmeta-martini_20261208_1244.img",
+                "SHA256": "3c7d4e3dc7ccc826a46d1e68e4331993bdd1e0c30e806f657d3c2d3016b56f94",
                 "size": 8192
             },
             {
-                "name": "dtbo-martini_20261111_2100.img",
-                "SHA256": "b52fc7467ac47c28c10b4611063b2c98130041bbedc788312bbc82a1dc986d89",
+                "name": "dtbo-martini_20261208_1244.img",
+                "SHA256": "be9d4013e74aaf2c2d3012c73c5ea84e84ebf1a44507bf08f2c2ed503862486a",
                 "size": 25165824
             },
             {
-                "name": "boot-martini_20261111_2100.img",
-                "SHA256": "b2e702a79b122e2a7c02cee2455900044fbdcd7b323aba2048ca0fccee0f0698",
+                "name": "boot-martini_20261208_1244.img",
+                "SHA256": "7071742451090579ebde42fc55b07d1606e8f8d8578e3610a69a6493dc8b9b08",
                 "size": 201326592
             },
             {
-                "name": "vendor_boot-martini_20261111_2100.img",
-                "SHA256": "5e1408ca3b3c9fe8dff5c526d4cf9a49f3436c5303c6cb49635b3cda0caa314b",
+                "name": "vendor_boot-martini_20261208_1244.img",
+                "SHA256": "ee9cb617fc179bbfca3cb7534ed8e3c2e305627b8ed298fd1564f9699b8ea2cf",
                 "size": 201326592
+            }
+        ],
+        "incremental": [
+            {
+                "filename": "martini-10ND3AXZdyPbTS.zip",
+                "os_patch_level": "2026-12-01",
+                "os_sdk_level": 37,
+                "sha256": "6110b21a3cfee4cf4b91978fd5dddda8c7439f2eb1f37838ef3391e18b17fcfc",
+                "size": 66108783,
+                "url": "https://download.pixelos.net/seventeen/martini/martini-10ND3AXZdyPbTS.zip",
+                "ota_property_files": "payload_metadata.bin:5667:485232,payload.bin:5667:66099717,payload_properties.txt:66105442:154,apex_info.pb:3092:1664,care_map.pb:4803:817,metadata:69:808,metadata.pb:945:2099                    "
             }
         ]
     }
