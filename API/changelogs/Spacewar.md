@@ -1,3 +1,7 @@
+# 23-Dec-2026
+- Platform upstream
+- Fixed random video playback stuttering
+
 # 08-Dec-2026
 - platform upstream (read blog)
 
