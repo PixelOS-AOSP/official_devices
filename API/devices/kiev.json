@@ -6,7 +6,7 @@
     "vendor": "Motorola",
     "codename": "kiev",
     "codename_alt": "kiev",
-    "active": true,
+    "active": false,
     "version": "sixteen",
     "release": "monthly",
     "last_updated": "11 June 2026",

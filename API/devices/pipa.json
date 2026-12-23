@@ -6,7 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "pipa",
     "codename_alt": "pipa",
-    "active": true,
+    "active": false,
     "version": "sixteen",
     "release": "monthly",
     "last_updated": "18 March 2026",
