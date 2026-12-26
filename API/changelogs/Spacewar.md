@@ -1,3 +1,7 @@
+# 26-Dec-2026
+- Fixed 6x6 lock grid 
+- Fixed Device freeze with chromium based browsers
+
 # 23-Dec-2026
 - Platform upstream
 - Fixed random video playback stuttering

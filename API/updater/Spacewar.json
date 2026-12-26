@@ -1,50 +1,50 @@
 [
     {
-        "datetime": 1797996113,
+        "datetime": 1798276118,
         "files": [
             {
-                "filename": "PixelOS_Spacewar-17.2-20261223-0321.zip",
+                "filename": "PixelOS_Spacewar-17.2-20261226-0908.zip",
                 "os_patch_level": "2026-12-05",
                 "os_sdk_level": 37,
-                "sha256": "eefe1d376ecf760755e907613276d5498f44770f82da7639eea8886f128fe777",
-                "size": 2956947375,
-                "url": "https://download.pixelos.net/seventeen/Spacewar/PixelOS_Spacewar-17.2-20261223-0321.zip",
-                "ota_property_files": "payload_metadata.bin:4148:46322,payload.bin:4148:2956939827,payload_properties.txt:2956944033:155,apex_info.pb:1971:1451,care_map.pb:3469:632,metadata:69:677,metadata.pb:814:1109                        "
+                "sha256": "146a7308bf4a61c1d825a90424848d5cd63e8392badc7a3f9fea822a75843f01",
+                "size": 2956921873,
+                "url": "https://download.pixelos.net/seventeen/Spacewar/PixelOS_Spacewar-17.2-20261226-0908.zip",
+                "ota_property_files": "payload_metadata.bin:4148:46322,payload.bin:4148:2956914325,payload_properties.txt:2956918531:155,apex_info.pb:1971:1451,care_map.pb:3469:632,metadata:69:677,metadata.pb:814:1109                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "super_empty-Spacewar_20261223_0321.img",
+                "name": "super_empty-Spacewar_20261226_0908.img",
                 "SHA256": "609e03dd1288b6e0b26ab26add4060789c938b66f51ceec11eeafa988b06212a",
                 "size": 5080
             },
             {
-                "name": "dtbo-Spacewar_20261223_0321.img",
+                "name": "dtbo-Spacewar_20261226_0908.img",
                 "SHA256": "7813a2175f94ff091cee33f5dba8564cfa2ce1d63bcc389463b3e74d455e2975",
                 "size": 25165824
             },
             {
-                "name": "boot-Spacewar_20261223_0321.img",
+                "name": "boot-Spacewar_20261226_0908.img",
                 "SHA256": "bc201053b0395f7d6da79ecc205610f774ce4ba701086efdb214b7957613132d",
                 "size": 100663296
             },
             {
-                "name": "vendor_boot-Spacewar_20261223_0321.img",
-                "SHA256": "71b770c254179cf2ce64fbd28f151d792a4bb840c74fba9116bb8a8c7fafccff",
+                "name": "vendor_boot-Spacewar_20261226_0908.img",
+                "SHA256": "f1af5fa6951546cdd44f8234fc3051197ae5c5f2db760626852ad7228e696c77",
                 "size": 100663296
             }
         ],
         "incremental": [
             {
-                "filename": "Spacewar-10NEdaD9aDmXDj.zip",
+                "filename": "Spacewar-10NEocqL072eQY.zip",
                 "os_patch_level": "2026-12-05",
                 "os_sdk_level": 37,
-                "sha256": "fa4aa3028457cec2e71a55b3619cef9e97ac16ac2f4c0ba77bb87a6e867213c8",
-                "size": 1303499128,
-                "url": "https://download.pixelos.net/seventeen/Spacewar/Spacewar-10NEdaD9aDmXDj.zip",
-                "ota_property_files": "payload_metadata.bin:5111:670871,payload.bin:5111:1303490616,payload_properties.txt:1303495785:156,apex_info.pb:2718:1667,care_map.pb:4432:632,metadata:69:795,metadata.pb:932:1738                        "
+                "sha256": "e3d5e4dd45220c989c7dfd6c90d9e123c0b28b8ecf41a0512ec7453f58ab2ef0",
+                "size": 24762469,
+                "url": "https://download.pixelos.net/seventeen/Spacewar/Spacewar-10NEocqL072eQY.zip",
+                "ota_property_files": "payload_metadata.bin:5079:259275,payload.bin:5079:24753991,payload_properties.txt:24759128:154,apex_info.pb:2683:1670,care_map.pb:4400:632,metadata:69:779,metadata.pb:916:1719                    "
             }
         ]
     }
