@@ -29,6 +29,16 @@
                 "SHA256": "fd8e46a1b50c47d93137fb0f1c14a5820c04c416b19206fee0486df30b17f7ee",
                 "size": 134217728
             }
+        ],
+        "incremental": [
+            {
+                "filename": "davinci-10NEdemi64KkH4.zip",
+                "os_patch_level": "2026-12-05",
+                "os_sdk_level": 37,
+                "sha256": "d176800a930f5de8e384e73c36633868233e26566ed5d2a6958aa296b8d01021",
+                "size": 2620502551,
+                "url": "https://download.pixelos.net/seventeen/davinci/davinci-10NEdemi64KkH4.zip"
+            }
         ]
     }
 ]

@@ -29,6 +29,16 @@
                 "SHA256": "668ab17f2ade7d91b71ecea0dadb9dceaab2ef748c442efd7b74d7b5ba53c908",
                 "size": 134217728
             }
+        ],
+        "incremental": [
+            {
+                "filename": "sweet-10NEddUb98Xq52.zip",
+                "os_patch_level": "2026-12-05",
+                "os_sdk_level": 37,
+                "sha256": "47f13b31d667cbe54598aba3e14fb73566a63b86b91e99f6fac6e32312d2a10a",
+                "size": 2595069677,
+                "url": "https://download.pixelos.net/seventeen/sweet/sweet-10NEddUb98Xq52.zip"
+            }
         ]
     }
 ]
