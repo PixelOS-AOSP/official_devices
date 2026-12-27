@@ -1,0 +1,50 @@
+[
+    {
+        "datetime": 1798362916,
+        "files": [
+            {
+                "filename": "PixelOS_mumba-17.2-20261227-0915.zip",
+                "os_patch_level": "2026-12-05",
+                "os_sdk_level": 37,
+                "sha256": "efd87f81f31c710e94ff2438df78abd1b5d2a493df795cfd4ea69f2ad55f2a7b",
+                "size": 2772957323,
+                "url": "https://download.pixelos.net/seventeen/mumba/PixelOS_mumba-17.2-20261227-0915.zip",
+                "ota_property_files": "payload_metadata.bin:4412:47628,payload.bin:4412:2772949511,payload_properties.txt:2772953981:155,apex_info.pb:2036:1517,care_map.pb:3600:765,metadata:69:670,metadata.pb:807:1181                        "
+            }
+        ],
+        "type": "ci",
+        "version": "17.0",
+        "additional_images": [
+            {
+                "name": "init_boot-mumba_20261227_0915.img",
+                "SHA256": "22cbcbfbed7612a9b2880931a9640c22791220e1531d70006a2e771ba05d10db",
+                "size": 8388608
+            },
+            {
+                "name": "recovery-mumba_20261227_0915.img",
+                "SHA256": "0c8bf3dc24f99a7cb7ba971a390395b8debecdedba6ca124efb5f4d80a751061",
+                "size": 134217728
+            },
+            {
+                "name": "super_empty-mumba_20261227_0915.img",
+                "SHA256": "23ce14f096a5518830d8146218d8b9f680c40627fb98310f6791ec68892dd4a8",
+                "size": 5184
+            },
+            {
+                "name": "dtbo-mumba_20261227_0915.img",
+                "SHA256": "3abeaebff6666c11d291889924c6164d2532f8a040b3c690160f0de7a50d9a15",
+                "size": 25165824
+            },
+            {
+                "name": "boot-mumba_20261227_0915.img",
+                "SHA256": "552bf2d887119af0db5cd38a79bb566d8960d47efc9eab1404fd7910a801507c",
+                "size": 100663296
+            },
+            {
+                "name": "vendor_boot-mumba_20261227_0915.img",
+                "SHA256": "0d86cac802ddebc2a3c514ae217692eb8a091a2e55aca6da85ace256265c4abf",
+                "size": 100663296
+            }
+        ]
+    }
+]
