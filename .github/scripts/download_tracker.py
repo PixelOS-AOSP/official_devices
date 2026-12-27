@@ -12,6 +12,7 @@ REPO_NAME = "releases-public"
 DIR_PATH = "API/downloads"
 
 API_ENDPOINT = f"https://api.github.com/repos/{ORG}/{REPO_NAME}/releases"
+CF_STATS_URL = "https://download.pixelos.net/stats?by=device"
 
 
 def add_dictionary_values(dict1: dict, dict2: dict) -> dict:
@@ -92,6 +93,14 @@ async def sf_per_device_count(client: AsyncClient, device_list: list[str]) -> di
     return _sf_json
 
 
+async def cf_per_device_count(client: AsyncClient) -> dict:
+    # All-time totals, so each run replaces the previous numbers. The worker
+    # leaves out downloads it redirects to SourceForge, which counts them itself.
+    r = await client.get(CF_STATS_URL)
+    r.raise_for_status()
+    return {entry["device"]: entry["downloads"] for entry in r.json()["devices"]}
+
+
 def gh_per_device_count(gh_data: dict) -> dict:
     _gh_json = {}
     for _, value in gh_data.items():
@@ -109,6 +118,8 @@ async def main():
         # fetch new data from github
         new_json = await fetch_new_downloads(client)
 
+        cf_per_device = await cf_per_device_count(client)
+
         # update the old json with new values
         latest_json = {**old_json, **new_json}
 
@@ -119,10 +130,16 @@ async def main():
         with open(f"{DIR_PATH}/total.json", "w") as fp:
             ghdc = merge_download_count(latest_json)
             sfdc = await sf_download_count(client)
-            data = {"github": ghdc, "sourceforge": sfdc, "total": (ghdc + sfdc)}
+            cfdc = sum(cf_per_device.values())
+            data = {
+                "github": ghdc,
+                "sourceforge": sfdc,
+                "cloudflare": cfdc,
+                "total": (ghdc + sfdc + cfdc),
+            }
             json.dump(data, fp, indent=4)
 
-        # per device, github and sf combined
+        # per device, github, sf and cloudflare combined
         with open(f"{DIR_PATH}/per_device.json", "w") as fp:
             # get device names from API folder
             device_list = [
@@ -132,8 +149,9 @@ async def main():
             ]
             _sf_per_device = await sf_per_device_count(client, device_list)
             _gh_per_device = gh_per_device_count(latest_json)
+            _per_device = add_dictionary_values(_sf_per_device, _gh_per_device)
             json.dump(
-                add_dictionary_values(_sf_per_device, _gh_per_device), fp, indent=4
+                add_dictionary_values(_per_device, cf_per_device), fp, indent=4
             )
 
 
