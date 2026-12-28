@@ -1,60 +1,60 @@
 [
     {
-        "datetime": 1794273683,
+        "datetime": 1798475444,
         "files": [
             {
-                "filename": "PixelOS_pdx224-17.0-20261110-0124.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "PixelOS_pdx224-17.2-20261228-1630.zip",
+                "os_patch_level": "2026-12-05",
                 "os_sdk_level": 37,
-                "sha256": "6dd5cdec801bea50b84c3b66a3d894bf3891c99587c8fb066af94b042a2175a8",
-                "size": 2760372786,
-                "url": "https://download.pixelos.net/seventeen/pdx224/PixelOS_pdx224-17.0-20261110-0124.zip",
-                "ota_property_files": "payload_metadata.bin:4574:161311,payload.bin:4574:2760364811,payload_properties.txt:2760369443:156,apex_info.pb:2232:1448,care_map.pb:3727:800,metadata:69:684,metadata.pb:821:1363                        "
+                "sha256": "84b92e6b0ca681072ba96b1ee7b4e7fe9cf94fdfe6883eaad32e9e9c65b4ee0d",
+                "size": 2980488535,
+                "url": "https://download.pixelos.net/seventeen/pdx224/PixelOS_pdx224-17.2-20261228-1630.zip",
+                "ota_property_files": "payload_metadata.bin:4569:45281,payload.bin:4569:2980480566,payload_properties.txt:2980485193:155,apex_info.pb:2227:1451,care_map.pb:3725:797,metadata:69:683,metadata.pb:820:1359                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "recovery-pdx224_20261110_0124.img",
-                "SHA256": "be30cc9c26456e5e306795bc9d8bfa10e02da2b54729fa1f39c88e6565f1f530",
+                "name": "recovery-pdx224_20261228_1630.img",
+                "SHA256": "d377d14dfd06644aa45276351753b0c3979a95f18efb2e71e37798295c58f778",
                 "size": 104857600
             },
             {
-                "name": "super_empty-pdx224_20261110_0124.img",
+                "name": "super_empty-pdx224_20261228_1630.img",
                 "SHA256": "a3f832f6f05fbce6b33c308c95df362a509b0a0b348d42fd092cd3bf184cd4b0",
                 "size": 5184
             },
             {
-                "name": "vbmeta-pdx224_20261110_0124.img",
-                "SHA256": "152e2bfa1ee9b67189d9a57b36e96355e6f0a58711838c898f5968e59db70c6a",
+                "name": "vbmeta-pdx224_20261228_1630.img",
+                "SHA256": "e546c008ee5d9a88ea5c991f64305459384169f373253d715a5c36b2981b331b",
                 "size": 8192
             },
             {
-                "name": "dtbo-pdx224_20261110_0124.img",
-                "SHA256": "9f367dc62898ac295531a3fab4b76896e1df97bf9eb13317aed052426318c03b",
+                "name": "dtbo-pdx224_20261228_1630.img",
+                "SHA256": "8833632be7243e67cc36878a92679dc2b362060ed1c5b46d4b819cca74de9732",
                 "size": 25165824
             },
             {
-                "name": "boot-pdx224_20261110_0124.img",
-                "SHA256": "803388495470d3e91cc19ea92ad7750027e9bfb8e659b68d6d2303f69d589fa9",
+                "name": "boot-pdx224_20261228_1630.img",
+                "SHA256": "6654fad4bc6606308328f4a638e1dec9794b46221156e43882595c1127a04ac5",
                 "size": 100663296
             },
             {
-                "name": "vendor_boot-pdx224_20261110_0124.img",
-                "SHA256": "d2e3e838d9ea2478368fe1539913fbdebbdadcf572889999a6d31c8ca3079539",
+                "name": "vendor_boot-pdx224_20261228_1630.img",
+                "SHA256": "ae4271e44738ba001894d67557bc597d7d192dba5b2ade6fc5662db4977e6c23",
                 "size": 100663296
             }
         ],
         "incremental": [
             {
-                "filename": "pdx224-10NC24fv3z3uyM.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "pdx224-10ND2I7h1pHRLg.zip",
+                "os_patch_level": "2026-12-05",
                 "os_sdk_level": 37,
-                "sha256": "969e06cd080f6f8d56901540468b99e5b95be1db843cf7835cdb2149800726c9",
-                "size": 74746423,
-                "url": "https://download.pixelos.net/seventeen/pdx224/pdx224-10NC24fv3z3uyM.zip",
-                "ota_property_files": "payload_metadata.bin:5762:339580,payload.bin:5762:74737262,payload_properties.txt:74743082:154,apex_info.pb:3204:1664,care_map.pb:4915:800,metadata:69:792,metadata.pb:929:2227                    "
+                "sha256": "e1a34ddc3e824700556f2e5c232c2a79dddc92dc39872158ebb50c407004459b",
+                "size": 1268855871,
+                "url": "https://download.pixelos.net/seventeen/pdx224/pdx224-10ND2I7h1pHRLg.zip",
+                "ota_property_files": "payload_metadata.bin:5791:622864,payload.bin:5791:1268846679,payload_properties.txt:1268852528:156,apex_info.pb:3233:1667,care_map.pb:4947:797,metadata:69:808,metadata.pb:945:2240                        "
             }
         ]
     }
