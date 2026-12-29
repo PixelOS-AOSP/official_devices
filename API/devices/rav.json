@@ -1,0 +1,16 @@
+{
+    "maintainers": [
+        "Tuan Anh"
+    ],
+    "model": "moto g(8)",
+    "vendor": "Motorola",
+    "codename": "rav",
+    "codename_alt": "rav",
+    "active": true,
+    "version": "seventeen",
+    "release": "monthly",
+    "last_updated": "",
+    "download_link": "",
+    "archive": "https://sourceforge.net/projects/pixelos-releases/files/seventeen/rav/",
+    "xda": null
+}
