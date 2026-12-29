@@ -12,7 +12,7 @@
             }
         ],
         "type": "ci",
-        "version": "17.0",
+        "version": "17.2",
         "additional_images": [
             {
                 "name": "recovery-toco_20261225_1653.img",

@@ -13,7 +13,7 @@
             }
         ],
         "type": "ci",
-        "version": "17.0",
+        "version": "17.2",
         "additional_images": [
             {
                 "name": "init_boot-mumba_20261227_0915.img",

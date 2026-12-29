@@ -13,7 +13,7 @@
             }
         ],
         "type": "ci",
-        "version": "17.0",
+        "version": "17.2",
         "additional_images": [
             {
                 "name": "boot-sunny_20261229_1225.img",
