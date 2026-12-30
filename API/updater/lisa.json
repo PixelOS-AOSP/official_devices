@@ -1,45 +1,45 @@
 [
     {
-        "datetime": 1796820310,
+        "datetime": 1798548616,
         "files": [
             {
-                "filename": "PixelOS_lisa-17.0-20261209-1248.zip",
-                "os_patch_level": "2026-12-01",
+                "filename": "PixelOS_lisa-17.2-20261229-1250.zip",
+                "os_patch_level": "2026-12-05",
                 "os_sdk_level": 37,
-                "sha256": "419fe7f533b1c9fccae32149ed9954b1d8e5c66377de9a82c1f8a95ccb8344d3",
-                "size": 2758658153,
-                "url": "https://download.pixelos.net/seventeen/lisa/PixelOS_lisa-17.0-20261209-1248.zip",
-                "ota_property_files": "payload_metadata.bin:4418:184720,payload.bin:4418:2758650334,payload_properties.txt:2758654810:156,apex_info.pb:2083:1448,care_map.pb:3578:793,metadata:69:679,metadata.pb:816:1219                        "
+                "sha256": "69374db094c9829ee3b80e4962d0b894f52e4c453c8a3be4c100191655757d50",
+                "size": 2959605997,
+                "url": "https://download.pixelos.net/seventeen/lisa/PixelOS_lisa-17.2-20261229-1250.zip",
+                "ota_property_files": "payload_metadata.bin:4413:52349,payload.bin:4413:2959598184,payload_properties.txt:2959602655:155,apex_info.pb:2078:1451,care_map.pb:3576:790,metadata:69:678,metadata.pb:815:1215                        "
             }
         ],
         "type": "ci",
         "version": "17.0",
         "additional_images": [
             {
-                "name": "dtbo-lisa_20261209_1248.img",
-                "SHA256": "452da180348541b4fa2239f79ec007ddfd6c4056cdcb709679e50bd005e4ff78",
+                "name": "dtbo-lisa_20261229_1250.img",
+                "SHA256": "2d3d64207c068a0a33f95ba064cde049ef883a455867a11eb093a69ef6077e88",
                 "size": 25165824
             },
             {
-                "name": "boot-lisa_20261209_1248.img",
-                "SHA256": "5bf2176c8aa4de73edc27d55f362a1d529cc9eb26ad4bd9b713f9c4a4bd2abf1",
+                "name": "boot-lisa_20261229_1250.img",
+                "SHA256": "5157f800771dcfd946c29f70570258b63d5badc0ad68bf07e500d021b321552c",
                 "size": 201326592
             },
             {
-                "name": "vendor_boot-lisa_20261209_1248.img",
-                "SHA256": "63ff3ce8ba19d66d566b179e881cbb01cee5cd5c357b4a97694bb88b3aab9faa",
+                "name": "vendor_boot-lisa_20261229_1250.img",
+                "SHA256": "a96884098fb55fce6b489a31295f7ed893e0fe8f2937f708457a0cd2b1fa5e56",
                 "size": 100663296
             }
         ],
         "incremental": [
             {
-                "filename": "lisa-10ND4fK5wDoKfC.zip",
-                "os_patch_level": "2026-12-01",
+                "filename": "lisa-10NEdVtuQwG0XU.zip",
+                "os_patch_level": "2026-12-05",
                 "os_sdk_level": 37,
-                "sha256": "32f3b42f77eec22978ab5757e7e74ce912c0a81eced6c474fef84c57391ffe48",
-                "size": 76415165,
-                "url": "https://download.pixelos.net/seventeen/lisa/lisa-10ND4fK5wDoKfC.zip",
-                "ota_property_files": "payload_metadata.bin:5466:493314,payload.bin:5466:76406300,payload_properties.txt:76411824:154,apex_info.pb:2915:1664,care_map.pb:4626:793,metadata:69:785,metadata.pb:922:1945                    "
+                "sha256": "f7b5ea41824cae54361fbb2a4107343a4ec0857f5bc226ce59bc974dfa7f4031",
+                "size": 1238969539,
+                "url": "https://download.pixelos.net/seventeen/lisa/lisa-10NEdVtuQwG0XU.zip",
+                "ota_property_files": "payload_metadata.bin:5495:834779,payload.bin:5495:1238960643,payload_properties.txt:1238966196:156,apex_info.pb:2944:1667,care_map.pb:4658:790,metadata:69:801,metadata.pb:938:1958                        "
             }
         ]
     }
