@@ -1,0 +1,55 @@
+[
+    {
+        "datetime": 1798576221,
+        "files": [
+            {
+                "filename": "PixelOS_balese-17.2-20261229-2030.zip",
+                "os_patch_level": "2026-12-05",
+                "os_sdk_level": 37,
+                "sha256": "39e1c37645c72be127208de6ff129cdc51d60bc83a6910c08d04ec9d20e33392",
+                "size": 3398582511,
+                "url": "https://download.pixelos.net/seventeen/balese/PixelOS_balese-17.2-20261229-2030.zip",
+                "ota_property_files": "payload_metadata.bin:4925:53979,payload.bin:4925:3398574186,payload_properties.txt:3398579169:155,apex_info.pb:2299:1546,care_map.pb:3892:986,metadata:69:690,metadata.pb:827:1424                        "
+            }
+        ],
+        "type": "ci",
+        "version": "17.2",
+        "additional_images": [
+            {
+                "name": "init_boot-balese_20261229_2030.img",
+                "SHA256": "284cac9db07f9daabff3bde1140b04a7a6a33290e9f866c6823f8d7b807faa74",
+                "size": 8388608
+            },
+            {
+                "name": "recovery-balese_20261229_2030.img",
+                "SHA256": "7ed8834bcbd780c31887889dd29ad3d49425d44cd406bd0520acb304de1d1258",
+                "size": 104857600
+            },
+            {
+                "name": "super_empty-balese_20261229_2030.img",
+                "SHA256": "c425e301b13e20e54d402e5ec2eb3fe4ba59a56e16044ed86c8e75057c5dbad4",
+                "size": 5288
+            },
+            {
+                "name": "vbmeta-balese_20261229_2030.img",
+                "SHA256": "7acf073892d69d0933022d73502cf0b7de22de4c27a72ae413906ac751cf3164",
+                "size": 12288
+            },
+            {
+                "name": "dtbo-balese_20261229_2030.img",
+                "SHA256": "954bb344da0cf5520911984b6f6d4da93e89c91f3c7f70f7acc39b74d5bbc8bb",
+                "size": 25165824
+            },
+            {
+                "name": "boot-balese_20261229_2030.img",
+                "SHA256": "a13f5353216e2e815cc997bf2d72281abe2d83009203c1b56eccbb5b0ec033fa",
+                "size": 201326592
+            },
+            {
+                "name": "vendor_boot-balese_20261229_2030.img",
+                "SHA256": "2ac04c13b4dab5368beeba596995aabbeed12d9f331805a577467816d03e6cd3",
+                "size": 201326592
+            }
+        ]
+    }
+]
