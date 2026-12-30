@@ -1,0 +1,35 @@
+[
+    {
+        "datetime": 1798571277,
+        "files": [
+            {
+                "filename": "PixelOS_rav-17.2-20261229-1907.zip",
+                "os_patch_level": "2026-12-05",
+                "os_sdk_level": 37,
+                "sha256": "f8b4aad4e1625bb3b887a82d037ac8a061f913387ed1698b9fb74d9283737eec",
+                "size": 2947685545,
+                "url": "https://download.pixelos.net/seventeen/rav/PixelOS_rav-17.2-20261229-1907.zip",
+                "ota_property_files": "payload_metadata.bin:4058:32536,payload.bin:4058:2947678087,payload_properties.txt:2947682203:155,apex_info.pb:1904:1451,care_map.pb:3402:609,metadata:69:669,metadata.pb:806:1050                        "
+            }
+        ],
+        "type": "ci",
+        "version": "17.0",
+        "additional_images": [
+            {
+                "name": "recovery-rav_20261229_1907.img",
+                "SHA256": "aaf83efb1dc7a99e6b46e5e35124c0567c8dea629b698d6d39d5ba27b52a5916",
+                "size": 67108864
+            },
+            {
+                "name": "dtbo-rav_20261229_1907.img",
+                "SHA256": "a59b21bbd91909cadfcfe73c78f2462eb0c206b3094a7c5b3592cd05609052b8",
+                "size": 8388608
+            },
+            {
+                "name": "boot-rav_20261229_1907.img",
+                "SHA256": "117790f2de0a0bcf9c5019eae150fe1a1fe2012f02f6a2648971ae2329120892",
+                "size": 67108864
+            }
+        ]
+    }
+]
